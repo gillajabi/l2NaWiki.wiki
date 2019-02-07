@@ -1,1 +1,1 @@
-| [북미 리니지2 기란서버 까페](https://cafe.naver.com/lineage2classicgiran) | [공식 홈페이지](https://www.lineage2.com/) | [공식 포럼](https://forums.lineage2.com/forum/34-classic/) |
+| ▶[북미 리니지2 클래식 기란서버 까페](https://cafe.naver.com/lineage2classicgiran) | ▶[ncsoft 북미 서버 공식 홈페이지](https://www.lineage2.com/) | ▶[ncsoft 북미 서버 공식 포럼](https://forums.lineage2.com/forum/34-classic/) |
