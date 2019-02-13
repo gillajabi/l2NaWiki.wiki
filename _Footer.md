@@ -1,4 +1,3 @@
-link 모음
 <table>
 <tbody>
 <tr>
