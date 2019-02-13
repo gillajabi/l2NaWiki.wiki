@@ -1,6 +1,6 @@
 ## 신규 계정 생성
 1. ncsoft 북미 [리니지2 홈페이지](https://www.lineage2.com/) 접속
-1. 우측 상단의 ![](https://docs.google.com/drawings/d/e/2PACX-1vThAl_iNU-0sAcaVn5f7NZ0cqWWzR5bm-SnMvLOD_51Xe_jaQ3uCp-6_96wOd8XX2gye_uGVQRZjmz_/pub?w=152&h=47) 클릭
+1. 우측 상단의 ![](https://docs.google.com/drawings/d/e/2PACX-1vThAl_iNU-0sAcaVn5f7NZ0cqWWzR5bm-SnMvLOD_51Xe_jaQ3uCp-6_96wOd8XX2gye_uGVQRZjmz_/pub?w=101&h=31) 클릭
 
 
 ## 계정 생성시 
