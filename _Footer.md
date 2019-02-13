@@ -1,3 +1,4 @@
+<p>
 <table>
 <tbody>
 <tr>
@@ -7,5 +8,4 @@
 </tr>
 </tbody>
 </table>
-
-[adjustable](http://google.com "Giiidd"){:target="_blank"}
+</p>
