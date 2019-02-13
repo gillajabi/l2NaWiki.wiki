@@ -1,4 +1,8 @@
-## 신규 계정 생성
+# 신규 계정 생성
+> **계정 생성 진행하기전 주의사항** 
+
+> 계정생성 마지막 과정인 인증메일 발송에 실패했다는 [화면](https://github.com/gillajabi/l2NaWiki/wiki/Account/_edit#%EA%B3%84%EC%A0%95%EC%83%9D%EC%84%B1-%EC%8B%A4%ED%8C%A8%ED%95%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)을 보게 된 경우 <u>5분 이내</u>에 계정생성을 재시도하지 마세요. PC블럭의 주된 원인입니다.
+
 1. ncsoft 북미 [리니지2 홈페이지](https://www.lineage2.com/) 접속
 1. 우측 상단의 ![](https://docs.google.com/drawings/d/e/2PACX-1vThAl_iNU-0sAcaVn5f7NZ0cqWWzR5bm-SnMvLOD_51Xe_jaQ3uCp-6_96wOd8XX2gye_uGVQRZjmz_/pub?w=101&h=31) 클릭
 1. Create NC Account 항목들
@@ -11,15 +15,17 @@
     * **Newsletters** : 굳이 체크 할 필요 없죠
     * **Authorizes IP** : 현재 계정을 생성하는 IP 주소를 접속이 가능한 IP로 등록.
     * **Terms** : 약관동의니 반드시 해야죠.
-
-### 계정생성 성공하는 경우
+1. 계정생성 성공시 Email Address에 기입한 메일로 확인 메일이 발송됨.
+    * 만약 메일 발송이 일정시간 지난 후에도 확인되지 않으면 메일 서비스의 스팸함을 한번 확인해보고 스팸함에도 없는 경우라면 해당 Email Address로 계정생성은 24시간 후(생성한 계정이 이메일 확인을 하지 않은 경우 자동으로 삭제되는 주기)에 시도하기를 권장.
+1. `[NCSOFT] Verify your email address` 라는 제목의 인증 메일에 담긴 링크를 클릭
+## 계정생성 성공하는 경우
 ![](https://docs.google.com/drawings/d/e/2PACX-1vQlZSPA6sX4wmNQB-oi2pZ9Ke6xmEvVEE3IYRbJBIKVtqE6aPoieXWKG0siEVdq3Sle9njjHics8Yg2/pub?w=787&h=443)
 
-### 계정생성 실패하는 경우
+## 계정생성 실패하는 경우
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSIBqI4e0lQmX_KBVF0Ust7WdfgA0pcDhFyz8sxldzWHT8QDVnM11W7ahbcu6Myhinipcr2HtLfi2wl/pub?w=787&h=443)
 
-
-## 계정 생성시 
-
-
-> 북미 리니지2는 현재 월 계정비를 지불하지 않는 `Free To Play`를 표방하고 있습니다. NCoin이라는 재화를 이용해서 구매하는 인게임(In-Game) 아이템들이 존재하기는 하지만 
+### 계정생성 실패 원인
+* ![](https://docs.google.com/drawings/d/e/2PACX-1vRIemxl2W2woDqpea6ZFQD-UXefvJCEccNmcIWY4jXzEZ2xQLBvIxS6_84ZywsAdYu1vFLyMUWnsNKS/pub?w=34&h=28) 홈페이지에서 일정기간 계정생성을 막아둔 경우 (확률 낮음)
+    * ![](https://docs.google.com/drawings/d/e/2PACX-1vRt0fMqtIA6jzRN7l7CDSEDXggP6LoJ76dGEOqSUoRgeoja1N2mtfUBeEvhJ251ZB1IS5tjQtjYZIMs/pub?w=34&h=22) 1-2시간 이후에 재시도
+* ![](https://docs.google.com/drawings/d/e/2PACX-1vRIemxl2W2woDqpea6ZFQD-UXefvJCEccNmcIWY4jXzEZ2xQLBvIxS6_84ZywsAdYu1vFLyMUWnsNKS/pub?w=34&h=28) 잦은 계정 생성 시도로 인해 해당 PC가 블럭대상이 된 경우
+    * ![](https://docs.google.com/drawings/d/e/2PACX-1vRt0fMqtIA6jzRN7l7CDSEDXggP6LoJ76dGEOqSUoRgeoja1N2mtfUBeEvhJ251ZB1IS5tjQtjYZIMs/pub?w=34&h=22) 스마트폰을 이용한 계정생성 시도 
