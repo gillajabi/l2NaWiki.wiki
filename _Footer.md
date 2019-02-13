@@ -1,4 +1,4 @@
-<p>
+link 모음
 <table>
 <tbody>
 <tr>
@@ -8,4 +8,3 @@
 </tr>
 </tbody>
 </table>
-</p>
